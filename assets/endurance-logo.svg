@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <!-- Matte Obsidian squircle surface -->
+    <linearGradient id="bgGrad" x1="24" y1="12" x2="232" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19191f" />
+      <stop offset="48%" stop-color="#101013" />
+      <stop offset="100%" stop-color="#08080a" />
+    </linearGradient>
+
+    <!-- Quiet overhead light -->
+    <radialGradient id="topGlow" cx="122" cy="54" r="154" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10" />
+      <stop offset="56%" stop-color="#ffffff" stop-opacity="0.018" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle glass rim -->
+    <linearGradient id="rimGrad" x1="128" y1="8" x2="128" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.075" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03" />
+    </linearGradient>
+
+    <!-- Delicate inner architectural arc -->
+    <linearGradient id="arcGrad" x1="48" y1="48" x2="208" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.09" />
+    </linearGradient>
+
+    <!-- Warm alabaster/ivory calligraphy ink -->
+    <linearGradient id="inkGrad" x1="88" y1="44" x2="176" y2="212" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="58%" stop-color="#f4f4f0" />
+      <stop offset="100%" stop-color="#d6d6ce" />
+    </linearGradient>
+
+    <filter id="inkShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000000" flood-opacity="0.48" />
+    </filter>
+  </defs>
+
+  <!-- Continuous Obsidian squircle -->
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#bgGrad)" />
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#topGlow)" />
+  <rect x="9.5" y="9.5" width="237" height="237" rx="56.5" stroke="url(#rimGrad)" stroke-width="3" />
+
+  <!-- Subtle precision compass-hairline ring (luxury timepiece aesthetic) -->
+  <circle cx="128" cy="128" r="91" stroke="url(#arcGrad)" stroke-width="1.25" />
+
+  <!-- Authentic Endurance Great Vibes calligraphic 'e', optically sculpted for small & large clarity -->
+  <g filter="url(#inkShadow)">
+    <path
+      d="M 107.01 204.00 Q 91.47 204.00 79.08 193.92 Q 66.70 183.85 66.70 163.27 Q 66.70 146.06 74.46 126.74 Q 82.23 107.43 95.04 90.42 Q 107.85 73.41 123.59 62.71 Q 139.34 52.00 155.29 52.00 Q 163.27 52.00 170.83 56.62 Q 178.39 61.24 178.39 72.57 Q 178.39 83.07 170.41 95.67 Q 162.43 108.27 147.73 119.18 Q 141.44 123.80 131.78 128.00 Q 122.12 132.20 112.46 134.93 Q 102.81 137.66 96.51 137.66 Q 94.41 142.70 92.52 151.09 Q 90.63 159.49 90.63 168.31 Q 90.63 178.81 94.83 187.20 Q 99.03 195.60 110.36 195.60 Q 124.22 195.60 136.19 187.62 Q 148.15 179.65 157.60 167.47 Q 167.05 155.29 173.77 142.70 Q 180.49 130.10 184.27 121.28 Q 189.30 121.28 189.30 125.06 Q 183.85 136.82 176.92 150.67 Q 169.99 164.53 160.54 176.50 Q 151.09 188.46 137.87 196.23 Q 124.64 204.00 107.01 204.00 Z M 99.45 130.10 Q 105.33 130.10 119.18 125.69 Q 133.04 121.28 144.38 111.62 Q 155.29 101.97 161.17 90.42 Q 167.05 78.87 167.05 70.90 Q 167.05 61.66 160.33 61.66 Q 155.29 61.66 146.48 68.38 Q 137.66 75.09 124.64 91.05 Q 116.66 101.13 109.52 112.88 Q 102.39 124.64 99.45 130.10 Z"
+      fill="url(#inkGrad)"
+      stroke="url(#inkGrad)"
+      stroke-width="6.5"
+      stroke-linejoin="round"
+      stroke-linecap="round"
+      paint-order="stroke fill"
+      fill-rule="nonzero"
+    />
+  </g>
+</svg>
