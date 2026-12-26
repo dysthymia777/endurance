@@ -10,7 +10,7 @@
 
 <br />
 
-**Minimalist cross-platform instance & modpack manager for Minecraft (Java & Horizon Rust)**
+**Minimalist cross-platform launcher & modpack workspace for Minecraft**
 
 <br />
 
@@ -37,8 +37,8 @@
 
 | Area | Highlights |
 | :--- | :--- |
-| **Dual-Engine: Java & Horizon (Rust)** | Manage classic **Java Edition** (Fabric, NeoForge, Forge, Quilt, Vanilla) and native **Horizon (Minecraft 26.4.1 in Rust · Vulkan)** instances in a single library, with automatic Horizon Nightly updates, `horizon-prepare` staging, `.hmod` registry support, and automatic `horizon-mods.txt` sync. |
-| **Unified Catalog & 1-Click Mod Updater** | Browse and install mods, modpacks (`.mrpack` & CurseForge archives), shaders, resource packs, and data packs from **Modrinth**, **CurseForge**, and **Horizon Registry**, plus one-click bulk content updates with automatic snapshot backups. |
+| **Java & Native Rust Engines** | Manage classic **Java Edition** (Fabric, NeoForge, Forge, Quilt, Vanilla) alongside native **Rust / Vulkan** instances (powered by Horizon) in one unified library — with automatic runtime updates, `.hmod` support, and one-click launch. |
+| **Unified Catalog & 1-Click Mod Updater** | Browse and install mods, modpacks (`.mrpack` & CurseForge archives), shaders, resource packs, and data packs from **Modrinth**, **CurseForge**, and the Rust mod registry, plus one-click bulk content updates with automatic snapshot backups. |
 | **Serverless P2P Co-op & Mod Sync** | Play LAN worlds with friends over encrypted **QUIC (`iroh`)** with automatic Minecraft LAN discovery (`224.0.2.60:4445`), invite codes, and CAS-backed mod/resourcepack synchronization — no dedicated server required. |
 | **Built-in Auto-Updater** | Checks official GitHub Releases on startup (configurable in **Settings → General**) or manually on demand, verifies downloads via `SHA256SUMS.txt`, and performs seamless one-click updates on Windows and Linux. |
 | **2D Spatial Canvas & Split-IDE** | Organize `mods`, `config`, notes, diagrams, and scripts on an infinite 2D workspace alongside an integrated Monaco Split-IDE (including JAR inspection) and visual `options.txt` editor (global & per-instance). |
