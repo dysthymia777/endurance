@@ -14,14 +14,14 @@
 
 <br />
 
-[![Release](https://img.shields.io/badge/Release-v1.2.0-18181b?style=flat-square&labelColor=0a0a0b&color=27272a)](https://github.com/dysthymia777/endurance/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.2.1-18181b?style=flat-square&labelColor=0a0a0b&color=27272a)](https://github.com/dysthymia777/endurance/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%26%20Linux%20(x64)-18181b?style=flat-square&labelColor=0a0a0b&color=27272a)](https://dysthymia777.github.io/endurance/#download)
 [![Core](https://img.shields.io/badge/Core-Rust%20%2B%20Tauri%20v2-18181b?style=flat-square&labelColor=0a0a0b&color=27272a)](https://dysthymia777.github.io/endurance/)
 [![License](https://img.shields.io/badge/License-PolyForm%20Strict%201.0.0-18181b?style=flat-square&labelColor=0a0a0b&color=27272a)](LICENSE)
 
 <br />
 
-**[Official Website](https://dysthymia777.github.io/endurance/)** &nbsp;&middot;&nbsp; **[Download v1.2.0](https://github.com/dysthymia777/endurance/releases/latest)** &nbsp;&middot;&nbsp; **[SHA-256 Checksums](https://github.com/dysthymia777/endurance/releases/download/v1.2.0/SHA256SUMS.txt)**
+**[Official Website](https://dysthymia777.github.io/endurance/)** &nbsp;&middot;&nbsp; **[Download v1.2.1](https://github.com/dysthymia777/endurance/releases/latest)** &nbsp;&middot;&nbsp; **[SHA-256 Checksums](https://github.com/dysthymia777/endurance/releases/download/v1.2.1/SHA256SUMS.txt)**
 
 </div>
 
@@ -37,7 +37,7 @@
 
 | Area | Highlights |
 | :--- | :--- |
-| **Java & Native Rust Engines** | Manage classic **Java Edition** (Fabric, NeoForge, Forge, Quilt, Vanilla) alongside native **Rust / Vulkan** instances (powered by Horizon) in one unified library — with automatic runtime updates, `.hmod` support, and one-click launch. |
+| **Java & Native Rust Engines** | Manage classic **Java Edition** (Fabric, NeoForge, Forge, Quilt, Vanilla) alongside native **Rust / Vulkan** instances (powered by Horizon) in one unified library — with automatic runtime updates, `.hmod` support, and full **Microsoft / Ely.by / Yggdrasil** authentication & skins on both engines. |
 | **Unified Catalog & 1-Click Mod Updater** | Browse and install mods, modpacks (`.mrpack` & CurseForge archives), shaders, resource packs, and data packs from **Modrinth**, **CurseForge**, and the Rust mod registry, plus one-click bulk content updates with automatic snapshot backups. |
 | **Serverless P2P Co-op & Mod Sync** | Play LAN worlds with friends over encrypted **QUIC (`iroh`)** with automatic Minecraft LAN discovery (`224.0.2.60:4445`), invite codes, and CAS-backed mod/resourcepack synchronization — no dedicated server required. |
 | **Built-in Auto-Updater** | Checks official GitHub Releases on startup (configurable in **Settings → General**) or manually on demand, verifies downloads via `SHA256SUMS.txt`, and performs seamless one-click updates on Windows and Linux. |
@@ -47,15 +47,15 @@
 
 ---
 
-### Downloads (`v1.2.0`)
+### Downloads (`v1.2.1`)
 
 | Platform | Artifact | Install / Run |
 | :--- | :--- | :--- |
-| **Windows 10/11 (`x64`)** | [`Endurance-1.2.0-win64.zip`](https://github.com/dysthymia777/endurance/releases/download/v1.2.0/Endurance-1.2.0-win64.zip) | Extract and run `Endurance.exe` *(no installer required)* |
-| **Linux Universal (`x86_64`)** | [`Endurance-1.2.0-linux-x86_64.AppImage`](https://github.com/dysthymia777/endurance/releases/download/v1.2.0/Endurance-1.2.0-linux-x86_64.AppImage) | `chmod +x Endurance-1.2.0-linux-x86_64.AppImage && ./Endurance-1.2.0-linux-x86_64.AppImage` |
-| **Ubuntu / Debian (`amd64`)** | [`Endurance-1.2.0-linux-amd64.deb`](https://github.com/dysthymia777/endurance/releases/download/v1.2.0/Endurance-1.2.0-linux-amd64.deb) | `sudo apt install ./Endurance-1.2.0-linux-amd64.deb` |
-| **Linux Portable (`x64`)** | [`Endurance-1.2.0-linux-x64.tar.gz`](https://github.com/dysthymia777/endurance/releases/download/v1.2.0/Endurance-1.2.0-linux-x64.tar.gz) | Extract `Endurance/` and run `./Endurance` |
-| **Checksums** | [`SHA256SUMS.txt`](https://github.com/dysthymia777/endurance/releases/download/v1.2.0/SHA256SUMS.txt) | Verify integrity of every release archive |
+| **Windows 10/11 (`x64`)** | [`Endurance-1.2.1-win64.zip`](https://github.com/dysthymia777/endurance/releases/download/v1.2.1/Endurance-1.2.1-win64.zip) | Extract and run `Endurance.exe` *(no installer required)* |
+| **Linux Universal (`x86_64`)** | [`Endurance-1.2.1-linux-x86_64.AppImage`](https://github.com/dysthymia777/endurance/releases/download/v1.2.1/Endurance-1.2.1-linux-x86_64.AppImage) | `chmod +x Endurance-1.2.1-linux-x86_64.AppImage && ./Endurance-1.2.1-linux-x86_64.AppImage` |
+| **Ubuntu / Debian (`amd64`)** | [`Endurance-1.2.1-linux-amd64.deb`](https://github.com/dysthymia777/endurance/releases/download/v1.2.1/Endurance-1.2.1-linux-amd64.deb) | `sudo apt install ./Endurance-1.2.1-linux-amd64.deb` |
+| **Linux Portable (`x64`)** | [`Endurance-1.2.1-linux-x64.tar.gz`](https://github.com/dysthymia777/endurance/releases/download/v1.2.1/Endurance-1.2.1-linux-x64.tar.gz) | Extract `Endurance/` and run `./Endurance` |
+| **Checksums** | [`SHA256SUMS.txt`](https://github.com/dysthymia777/endurance/releases/download/v1.2.1/SHA256SUMS.txt) | Verify integrity of every release archive |
 
 > **Windows SmartScreen note:** Early `v1.x` Windows builds do not yet carry a commercial Authenticode code-signing certificate. On first run, click **More info → Run anyway** (you can verify the binary against `SHA256SUMS.txt`). All subsequent updates download and apply directly inside Endurance without triggering SmartScreen.
 
