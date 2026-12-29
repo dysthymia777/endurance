@@ -1,0 +1,15 @@
+{
+  "tag": "v1.4.0",
+  "version": "1.4.0",
+  "assets": {
+    "winUrl": "https://github.com/dysthymia777/endurance/releases/download/v1.4.0/Endurance-1.4.0-win64.zip",
+    "appImageUrl": "https://github.com/dysthymia777/endurance/releases/download/v1.4.0/Endurance-1.4.0-linux-x86_64.AppImage",
+    "debUrl": "https://github.com/dysthymia777/endurance/releases/download/v1.4.0/Endurance-1.4.0-linux-amd64.deb",
+    "tarUrl": "https://github.com/dysthymia777/endurance/releases/download/v1.4.0/Endurance-1.4.0-linux-x64.tar.gz",
+    "sumsUrl": "https://github.com/dysthymia777/endurance/releases/download/v1.4.0/SHA256SUMS.txt"
+  },
+  "sizesMb": {
+    "win": "15.8",
+    "linux": "102.5"
+  }
+}

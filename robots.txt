@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dysthymia777.github.io/endurance/sitemap.xml
