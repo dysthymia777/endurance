@@ -38,12 +38,13 @@
       'shots.4.tag': 'Migration, Java & Themes',
       'shots.5.title': 'P2P Co-op & Mod Sync',
       'shots.5.tag': 'Encrypted QUIC \u00b7 Auto LAN',
-      'download.metaDefault': 'Windows 10/11 & Linux (x64)',
+      'download.metaDefault': 'Windows 10/11, Linux (x64) & Android (Beta)',
       'download.title': 'Download Endurance',
       'download.subtitle':
-        'Standalone builds distributed via GitHub Releases. Ready out of the box on Windows and Linux — no background bloat.',
+        'Standalone builds distributed via GitHub Releases for Windows, Linux, and Android (Beta) — ready out of the box with no background bloat.',
       'download.winCta': 'Download for Windows',
       'download.linuxCta': 'Download for Linux (.AppImage)',
+      'download.androidCta': 'Android (.apk)',
       'download.debCta': 'Ubuntu / Debian (.deb)',
       'download.tarCta': 'Linux Portable (.tar.gz)',
       'download.checksums': 'SHA-256 Checksums',
@@ -51,7 +52,7 @@
       'download.smartscreenNote':
         'Windows SmartScreen: early builds are unsigned — click More info \u2192 Run anyway. Future updates install automatically inside Endurance.',
       'platforms.available': 'Available',
-      'platforms.android': 'v2.0 In Progress',
+      'platforms.android': 'v2.0 Beta',
       'platforms.ios': 'v2.1 Experimental',
       'footer.disclaimer':
         'Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.',
@@ -75,9 +76,9 @@
       'details.r2Title': 'Dual Engines, Inline 3D Skins & Desktop Polish (Live in v1.4)',
       'details.r2Desc':
         'Java Edition and native Rust/Vulkan (.hmod/.hpack) in one library, officially approved Microsoft OAuth, UI scaling, unified shortcuts, and inline 3D skin & cape inspector.',
-      'details.r3Title': 'Endurance for Android (In Development)',
+      'details.r3Title': 'Endurance 2.0 & Android Beta (Live Now)',
       'details.r3Desc':
-        'Unified adaptive Android APK with a built-in native Rust/Vulkan engine, Touch HUD, Microsoft & Ely.by auth, and P2P cross-play with PC.',
+        'Faster startup, redesigned Material 3 desktop & mobile UI, and the first public Android Beta APK with a native Rust/Vulkan engine, Bedrock-style touch HUD, full audio, Microsoft & Ely.by auth, and P2P cross-play.',
       'details.r4Title': 'iOS Metal (Experimental)',
       'details.r4Desc': 'No-JIT Rust/Metal .ipa builds via sideloading for Apple devices.',
     },
@@ -114,12 +115,13 @@
       'shots.4.tag': 'Миграция, Java и темы',
       'shots.5.title': 'P2P-кооп и синхронизация',
       'shots.5.tag': 'Шифрование QUIC \u00b7 Авто-LAN',
-      'download.metaDefault': 'Windows 10/11 и Linux (x64)',
+      'download.metaDefault': 'Windows 10/11, Linux (x64) и Android (Beta)',
       'download.title': 'Скачать Endurance',
       'download.subtitle':
-        'Готовые сборки через GitHub Releases для Windows и Linux. Работают сразу из коробки — без тяжёлых установщиков и фонового мусора.',
+        'Готовые сборки через GitHub Releases для Windows, Linux и Android (Beta). Работают сразу из коробки — без тяжёлых установщиков и фонового мусора.',
       'download.winCta': 'Скачать для Windows',
       'download.linuxCta': 'Скачать для Linux (.AppImage)',
+      'download.androidCta': 'Android (.apk)',
       'download.debCta': 'Ubuntu / Debian (.deb)',
       'download.tarCta': 'Портативный Linux (.tar.gz)',
       'download.checksums': 'Хэши SHA-256',
@@ -127,7 +129,7 @@
       'download.smartscreenNote':
         'Windows SmartScreen: ранние сборки пока без цифровой подписи — нажмите «Подробнее» \u2192 «Выполнить в любом случае». Дальнейшие обновления устанавливаются внутри Endurance.',
       'platforms.available': 'Доступно',
-      'platforms.android': 'v2.0 в разработке',
+      'platforms.android': 'v2.0 Beta',
       'platforms.ios': 'v2.1 эксперимент',
       'footer.disclaimer':
         'Не является официальным продуктом Minecraft. Не одобрено и не связано с Mojang или Microsoft.',
@@ -151,9 +153,9 @@
       'details.r2Title': 'Два движка, 3D-осмотр и полировка (в v1.4)',
       'details.r2Desc':
         'Java Edition и нативный Rust/Vulkan (.hmod/.hpack) в одной библиотеке, одобренный Microsoft OAuth, масштаб интерфейса, горячие клавиши и встроенный 3D-осмотр скина и плаща.',
-      'details.r3Title': 'Endurance для Android (в разработке)',
+      'details.r3Title': 'Endurance 2.0 и Android Beta (Уже вышло)',
       'details.r3Desc':
-        'Единый адаптивный Android APK со встроенным нативным Rust/Vulkan-движком, сенсорным HUD, авторизацией Microsoft и Ely.by и P2P-кроссплеем с ПК.',
+        'Ускоренный запуск, обновлённый интерфейс Material 3 для ПК и смартфонов и первая публичная Android Beta с нативным Rust/Vulkan-движком, сенсорным управлением в стиле Bedrock, полным звуком, Microsoft/Ely.by и P2P-коопом.',
       'details.r4Title': 'iOS Metal (экспериментально)',
       'details.r4Desc': 'Сборки на Rust/Metal .ipa без JIT для установки через sideloading.',
     },
@@ -169,21 +171,30 @@
   ];
 
   var currentLang = 'en';
-  var releaseSizes = { win: null, linux: null };
+  var releaseSizes = { win: null, linux: null, android: null };
   var currentLightboxIdx = 0;
   var isDesktopLinux = false;
+  var isAndroid = false;
 
   try {
     var ua = (window.navigator && (window.navigator.userAgent || window.navigator.platform)) || '';
-    isDesktopLinux = /Linux|X11/i.test(ua) && !/Android/i.test(ua);
+    isAndroid = /Android/i.test(ua);
+    isDesktopLinux = /Linux|X11/i.test(ua) && !isAndroid;
   } catch (e) {}
 
   function applyDetectedOsOrder() {
-    if (!isDesktopLinux) return;
     var actions = document.getElementById('download-actions');
     var winBtn = document.getElementById('download-win');
     var linuxBtn = document.getElementById('download-linux');
-    if (actions && winBtn && linuxBtn) {
+    var androidBtn = document.getElementById('download-android');
+    if (!actions || !winBtn) return;
+    if (isAndroid && androidBtn) {
+      androidBtn.classList.remove('btn-secondary');
+      androidBtn.classList.add('btn-primary');
+      winBtn.classList.remove('btn-primary');
+      winBtn.classList.add('btn-secondary');
+      actions.insertBefore(androidBtn, winBtn);
+    } else if (isDesktopLinux && linuxBtn) {
       linuxBtn.classList.remove('btn-secondary');
       linuxBtn.classList.add('btn-primary');
       winBtn.classList.remove('btn-primary');
@@ -214,18 +225,27 @@
   function updateReleaseMetaText() {
     var metaEl = document.getElementById('release-meta');
     if (!metaEl) return;
-    var activeSize = isDesktopLinux ? releaseSizes.linux : releaseSizes.win;
+    var activeSize = isAndroid
+      ? releaseSizes.android
+      : isDesktopLinux
+        ? releaseSizes.linux
+        : releaseSizes.win;
     if (activeSize) {
-      if (isDesktopLinux) {
+      if (isAndroid) {
         metaEl.textContent =
           currentLang === 'ru'
-            ? 'Linux x64 \u00b7 AppImage (' + activeSize + ' МБ) \u00b7 .deb \u00b7 Windows'
-            : 'Linux x64 \u00b7 AppImage (' + activeSize + ' MB) \u00b7 .deb \u00b7 Windows';
+            ? 'Android arm64 Beta \u00b7 APK (' + activeSize + ' МБ) \u00b7 Windows \u00b7 Linux'
+            : 'Android arm64 Beta \u00b7 APK (' + activeSize + ' MB) \u00b7 Windows \u00b7 Linux';
+      } else if (isDesktopLinux) {
+        metaEl.textContent =
+          currentLang === 'ru'
+            ? 'Linux x64 \u00b7 AppImage (' + activeSize + ' МБ) \u00b7 .deb \u00b7 Windows \u00b7 Android Beta'
+            : 'Linux x64 \u00b7 AppImage (' + activeSize + ' MB) \u00b7 .deb \u00b7 Windows \u00b7 Android Beta';
       } else {
         metaEl.textContent =
           currentLang === 'ru'
-            ? 'Windows 10/11 x64 \u00b7 ZIP (' + activeSize + ' МБ) \u00b7 Linux'
-            : 'Windows 10/11 x64 \u00b7 ZIP (' + activeSize + ' MB) \u00b7 Linux';
+            ? 'Windows 10/11 x64 \u00b7 ZIP (' + activeSize + ' МБ) \u00b7 Linux \u00b7 Android Beta'
+            : 'Windows 10/11 x64 \u00b7 ZIP (' + activeSize + ' MB) \u00b7 Linux \u00b7 Android Beta';
       }
     } else {
       metaEl.textContent = t('download.metaDefault');
@@ -981,6 +1001,7 @@
         var verEl = document.getElementById('release-version');
         var winBtn = document.getElementById('download-win');
         var linuxBtn = document.getElementById('download-linux');
+        var androidBtn = document.getElementById('download-android');
         var debLink = document.getElementById('download-deb');
         var tarLink = document.getElementById('download-tar');
         var sumsLink = document.getElementById('download-sums');
@@ -991,6 +1012,7 @@
         if (meta.assets && typeof meta.assets === 'object') {
           if (meta.assets.winUrl && winBtn) winBtn.href = meta.assets.winUrl;
           if (meta.assets.appImageUrl && linuxBtn) linuxBtn.href = meta.assets.appImageUrl;
+          if (meta.assets.androidUrl && androidBtn) androidBtn.href = meta.assets.androidUrl;
           if (meta.assets.debUrl && debLink) debLink.href = meta.assets.debUrl;
           if (meta.assets.tarUrl && tarLink) tarLink.href = meta.assets.tarUrl;
           if (meta.assets.sumsUrl && sumsLink) sumsLink.href = meta.assets.sumsUrl;
@@ -998,6 +1020,7 @@
         if (meta.sizesMb && typeof meta.sizesMb === 'object') {
           if (meta.sizesMb.win) releaseSizes.win = String(meta.sizesMb.win);
           if (meta.sizesMb.linux) releaseSizes.linux = String(meta.sizesMb.linux);
+          if (meta.sizesMb.android) releaseSizes.android = String(meta.sizesMb.android);
           updateReleaseMetaText();
         }
       })

@@ -1,15 +1,17 @@
 {
-  "tag": "v1.4.1",
-  "version": "1.4.1",
+  "tag": "v2.0.0",
+  "version": "2.0.0",
   "assets": {
-    "winUrl": "https://github.com/dysthymia777/endurance/releases/download/v1.4.1/Endurance-1.4.1-win64.zip",
-    "appImageUrl": "https://github.com/dysthymia777/endurance/releases/download/v1.4.1/Endurance-1.4.1-linux-x86_64.AppImage",
-    "debUrl": "https://github.com/dysthymia777/endurance/releases/download/v1.4.1/Endurance-1.4.1-linux-amd64.deb",
-    "tarUrl": "https://github.com/dysthymia777/endurance/releases/download/v1.4.1/Endurance-1.4.1-linux-x64.tar.gz",
-    "sumsUrl": "https://github.com/dysthymia777/endurance/releases/download/v1.4.1/SHA256SUMS.txt"
+    "winUrl": "https://github.com/dysthymia777/endurance/releases/download/v2.0.0/Endurance-2.0.0-win64.zip",
+    "appImageUrl": "https://github.com/dysthymia777/endurance/releases/download/v2.0.0/Endurance-2.0.0-linux-x86_64.AppImage",
+    "androidUrl": "https://github.com/dysthymia777/endurance/releases/download/v2.0.0/Endurance-2.0.0-beta.1-android-arm64.apk",
+    "debUrl": "https://github.com/dysthymia777/endurance/releases/download/v2.0.0/Endurance-2.0.0-linux-amd64.deb",
+    "tarUrl": "https://github.com/dysthymia777/endurance/releases/download/v2.0.0/Endurance-2.0.0-linux-x64.tar.gz",
+    "sumsUrl": "https://github.com/dysthymia777/endurance/releases/download/v2.0.0/SHA256SUMS.txt"
   },
   "sizesMb": {
-    "win": "16.4",
-    "linux": "103.1"
+    "win": "16.0",
+    "linux": "99.8",
+    "android": "100.6"
   }
 }
