@@ -52,8 +52,8 @@
       'download.smartscreenNote':
         'Windows SmartScreen: early builds are unsigned — click More info \u2192 Run anyway. Future updates install automatically inside Endurance.',
       'platforms.available': 'Available',
-      'platforms.android': 'v2.0 Beta',
-      'platforms.ios': 'v2.1 Experimental',
+      'platforms.android': 'v2.1 Beta',
+      'platforms.ios': 'v2.2 Experimental',
       'footer.disclaimer':
         'Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.',
       'footer.details': 'Details & Roadmap',
@@ -76,11 +76,14 @@
       'details.r2Title': 'Dual Engines, Inline 3D Skins & Desktop Polish (Live in v1.4)',
       'details.r2Desc':
         'Java Edition and native Rust/Vulkan (.hmod/.hpack) in one library, officially approved Microsoft OAuth, UI scaling, unified shortcuts, and inline 3D skin & cape inspector.',
-      'details.r3Title': 'Endurance 2.0 & Android Beta (Live Now)',
+      'details.r3Title': 'Endurance 2.0 & Android Beta (Live in v2.0)',
       'details.r3Desc':
         'Faster startup, redesigned Material 3 desktop & mobile UI, and the first public Android Beta APK with a native Rust/Vulkan engine, Bedrock-style touch HUD, full audio, Microsoft & Ely.by auth, and P2P cross-play.',
-      'details.r4Title': 'iOS Metal (Experimental)',
-      'details.r4Desc': 'No-JIT Rust/Metal .ipa builds via sideloading for Apple devices.',
+      'details.r4Title': 'Co-op v2, Player Comfort & Pixel Android HUD (Live Now)',
+      'details.r4Desc':
+        'Multi-transport VPN-free P2P Co-op (Direct TCP+UPnP, QUIC, self-hostable WSS), in-place MC version switcher, world ZIP backups, servers.dat live ping, screenshots gallery, desktop shortcuts, Drag & Drop import, and a true pixel-art Android HUD with F3.',
+      'details.r5Title': 'iOS Metal (Experimental)',
+      'details.r5Desc': 'No-JIT Rust/Metal .ipa builds via sideloading for Apple devices.',
     },
     ru: {
       pageTitle: 'Endurance — Минималистичный лаунчер Minecraft',
@@ -129,8 +132,8 @@
       'download.smartscreenNote':
         'Windows SmartScreen: ранние сборки пока без цифровой подписи — нажмите «Подробнее» \u2192 «Выполнить в любом случае». Дальнейшие обновления устанавливаются внутри Endurance.',
       'platforms.available': 'Доступно',
-      'platforms.android': 'v2.0 Beta',
-      'platforms.ios': 'v2.1 эксперимент',
+      'platforms.android': 'v2.1 Beta',
+      'platforms.ios': 'v2.2 эксперимент',
       'footer.disclaimer':
         'Не является официальным продуктом Minecraft. Не одобрено и не связано с Mojang или Microsoft.',
       'footer.details': 'О проекте и планы',
@@ -153,11 +156,14 @@
       'details.r2Title': 'Два движка, 3D-осмотр и полировка (в v1.4)',
       'details.r2Desc':
         'Java Edition и нативный Rust/Vulkan (.hmod/.hpack) в одной библиотеке, одобренный Microsoft OAuth, масштаб интерфейса, горячие клавиши и встроенный 3D-осмотр скина и плаща.',
-      'details.r3Title': 'Endurance 2.0 и Android Beta (Уже вышло)',
+      'details.r3Title': 'Endurance 2.0 и Android Beta (в v2.0)',
       'details.r3Desc':
         'Ускоренный запуск, обновлённый интерфейс Material 3 для ПК и смартфонов и первая публичная Android Beta с нативным Rust/Vulkan-движком, сенсорным управлением в стиле Bedrock, полным звуком, Microsoft/Ely.by и P2P-коопом.',
-      'details.r4Title': 'iOS Metal (экспериментально)',
-      'details.r4Desc': 'Сборки на Rust/Metal .ipa без JIT для установки через sideloading.',
+      'details.r4Title': 'Co-op v2, комфорт игрока и пиксельный Android HUD (Уже вышло)',
+      'details.r4Desc':
+        'Многотранспортный P2P-кооп без VPN (Direct TCP+UPnP, QUIC, свой WSS-релей), смена версии MC на месте, ZIP-бэкапы миров, живой пинг servers.dat, галерея скриншотов, ярлыки, Drag & Drop импорт и настоящий пиксель-арт HUD на Android с F3.',
+      'details.r5Title': 'iOS Metal (экспериментально)',
+      'details.r5Desc': 'Сборки на Rust/Metal .ipa без JIT для установки через sideloading.',
     },
   };
 
