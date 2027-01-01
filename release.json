@@ -8,6 +8,7 @@
     "debUrl": "https://github.com/dysthymia777/endurance/releases/download/v2.2.1/Endurance-2.2.1-linux-amd64.deb",
     "tarUrl": "https://github.com/dysthymia777/endurance/releases/download/v2.2.1/Endurance-2.2.1-linux-x64.tar.gz",
     "iosUrl": "https://github.com/dysthymia777/endurance/releases/download/v2.2.1/Endurance-2.2.1-ios-experimental.ipa",
+    "altstoreSourceUrl": "https://dysthymia777.github.io/endurance/altstore-source.json",
     "sumsUrl": "https://github.com/dysthymia777/endurance/releases/download/v2.2.1/SHA256SUMS.txt"
   },
   "sizesMb": {

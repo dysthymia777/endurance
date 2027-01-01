@@ -1,0 +1,47 @@
+{
+  "$schema": "https://github.com/SideStore/sidestore-source-types/raw/main/schema.json",
+  "name": "Endurance",
+  "subtitle": "Minimalist Minecraft Launcher for iOS (No-JIT Metal)",
+  "description": "Official SideStore, AltStore, and Feather source for Endurance — native No-JIT Rust/Metal Minecraft launcher with Microsoft & Ely.by auth, pixel-art touch HUD, and Cross-Engine P2P Co-op.",
+  "iconURL": "https://dysthymia777.github.io/endurance/assets/endurance-icon.png",
+  "website": "https://dysthymia777.github.io/endurance/",
+  "tintColor": "#3AA892",
+  "featuredApps": [
+    "app.endurance.launcher"
+  ],
+  "apps": [
+    {
+      "name": "Endurance",
+      "bundleIdentifier": "app.endurance.launcher",
+      "developerName": "Endurance",
+      "subtitle": "Minimalist Minecraft Launcher (No-JIT Metal)",
+      "localizedDescription": "Minimalist, native Minecraft launcher & embedded Rust/Metal engine for iOS 17+ — works completely without jailbreak and without JIT.\n\nHighlights:\n• Native No-JIT AOT Rust + Metal engine (launches like a regular app, no StikJIT/debugger needed)\n• Official Mojang-approved Microsoft OAuth 2.0, Ely.by, custom Yggdrasil & offline profiles\n• Cross-Engine P2P Co-op (play together with Windows, Linux, and Android friends)\n• Pixel-art Bedrock-style touch HUD with built-in F3, full audio & languages, Render Scale (50%–100%), and Jetsam-safe memory tuning\n• Built-in unified Modrinth / CurseForge / Rust mod catalog",
+      "iconURL": "https://dysthymia777.github.io/endurance/assets/endurance-icon.png",
+      "tintColor": "#3AA892",
+      "category": "games",
+      "screenshotURLs": [
+        "https://dysthymia777.github.io/endurance/assets/screenshots/welcome.png",
+        "https://dysthymia777.github.io/endurance/assets/screenshots/instances.png",
+        "https://dysthymia777.github.io/endurance/assets/screenshots/coop.png"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Endurance uses the local network to discover LAN Minecraft worlds and run P2P Co-op."
+        }
+      },
+      "versions": [
+        {
+          "version": "2.2.1",
+          "buildVersion": "202109",
+          "date": "2027-01-01",
+          "localizedDescription": "Major iOS stabilization release:\n• UIKit openURL support for Microsoft login and external links\n• Fixed DNS resolver SystemConfiguration crash on iOS\n• Non-blocking CFRunLoopTimer engine handoff & background resource assembly (prevents Watchdog 0x8badf00d)\n• Jetsam-safe texture/PBR memory caps & Metal UI polish",
+          "downloadURL": "https://github.com/dysthymia777/endurance/releases/download/v2.2.1/Endurance-2.2.1-ios-experimental.ipa",
+          "size": 98739942,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}

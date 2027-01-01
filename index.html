@@ -440,8 +440,9 @@
             target="_blank"
             rel="noopener noreferrer"
             id="download-ios"
+            data-open-ios-modal
             data-i18n="download.iosCta"
-          >iOS Experimental (.ipa)</a>
+          >iOS Experimental (.ipa / SideStore)</a>
           <span class="sublink-sep" aria-hidden="true">&middot;</span>
           <a
             href="https://github.com/dysthymia777/endurance/releases/download/v2.2.1/SHA256SUMS.txt"
@@ -479,11 +480,11 @@
             <span class="platform-name">Android</span>
             <span class="platform-state" data-i18n="platforms.android">v2.2 Beta</span>
           </div>
-          <div class="platform-item is-available">
+          <button type="button" class="platform-item is-available is-clickable" data-open-ios-modal>
             <span class="platform-dot" aria-hidden="true"></span>
             <span class="platform-name">iOS</span>
             <span class="platform-state" data-i18n="platforms.ios">v2.2 Experimental</span>
-          </div>
+          </button>
         </div>
       </div>
     </section>
@@ -583,6 +584,92 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- iOS Install Modal (SideStore / AltStore / Feather / Direct IPA) -->
+  <div class="modal-backdrop" id="ios-modal" role="dialog" aria-modal="true" aria-labelledby="ios-modal-title" hidden>
+    <div class="modal-dialog ios-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="section-eyebrow" data-i18n="ios.eyebrow">iOS 17+ &middot; No Jailbreak &middot; No JIT</span>
+          <h3 class="modal-title" id="ios-modal-title" data-i18n="ios.title">Install Endurance on iOS</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="ios-body">
+        <p class="ios-lead" data-i18n="ios.lead">
+          Works on stock iPhone &amp; iPad with zero jailbreak and zero JIT setup. Add Endurance's official source once to get automatic updates in SideStore, AltStore, or Feather.
+        </p>
+
+        <div class="ios-primary-grid">
+          <a
+            href="sidestore://source?url=https%3A%2F%2Fdysthymia777.github.io%2Fendurance%2Faltstore-source.json"
+            class="btn-primary ios-cta"
+            id="ios-add-sidestore"
+          >
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14M5 12h14" />
+            </svg>
+            <span data-i18n="ios.addSideStore">Add to SideStore</span>
+            <span class="btn-beta-badge" data-i18n="ios.recommended">Recommended</span>
+          </a>
+
+          <a
+            href="altstore://source?url=https%3A%2F%2Fdysthymia777.github.io%2Fendurance%2Faltstore-source.json"
+            class="btn-secondary ios-cta"
+            id="ios-add-altstore"
+          >
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14M5 12h14" />
+            </svg>
+            <span data-i18n="ios.addAltStore">Add to AltStore</span>
+          </a>
+        </div>
+
+        <div class="ios-source-box">
+          <div class="ios-source-label" data-i18n="ios.sourceLabel">Source URL (SideStore / AltStore / Feather / ESign)</div>
+          <div class="ios-source-row">
+            <code class="ios-source-code" id="ios-source-url">https://dysthymia777.github.io/endurance/altstore-source.json</code>
+            <button type="button" class="ios-copy-btn" id="ios-copy-source" data-i18n="ios.copy">Copy</button>
+          </div>
+        </div>
+
+        <div class="ios-steps">
+          <div class="ios-step">
+            <span class="ios-step-num">1</span>
+            <p data-i18n="ios.step1">Install SideStore (needs a PC once for 5 minutes — no jailbreak) or use Feather / ESign with your own signing certificate.</p>
+          </div>
+          <div class="ios-step">
+            <span class="ios-step-num">2</span>
+            <p data-i18n="ios.step2">Tap "Add to SideStore" above (or paste the Source URL) and install Endurance — updates will arrive automatically.</p>
+          </div>
+          <div class="ios-step">
+            <span class="ios-step-num">3</span>
+            <p data-i18n="ios.step3">Launch normally from your Home Screen — Endurance runs native Metal with no JIT required.</p>
+          </div>
+        </div>
+
+        <div class="ios-direct-row">
+          <a
+            href="https://github.com/dysthymia777/endurance/releases/download/v2.2.1/Endurance-2.2.1-ios-experimental.ipa"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secondary ios-direct-btn"
+            id="ios-modal-direct-ipa"
+          >
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v12M7 12l5 5 5-5M5 19h14" />
+            </svg>
+            <span id="ios-direct-ipa-label" data-i18n="ios.directIpa">Download .ipa directly (Sideloadly / LiveContainer / TrollStore)</span>
+          </a>
         </div>
       </div>
     </div>

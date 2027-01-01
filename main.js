@@ -47,11 +47,29 @@
       'download.androidCta': 'Android (.apk)',
       'download.debCta': 'Ubuntu / Debian (.deb)',
       'download.tarCta': 'Linux Portable (.tar.gz)',
-      'download.iosCta': 'iOS Experimental (.ipa)',
+      'download.iosCta': 'iOS Experimental (.ipa / SideStore)',
+      'download.iosBtnCta': 'iOS (.ipa / SideStore)',
       'download.checksums': 'SHA-256 Checksums',
       'download.allReleases': 'All Releases on GitHub',
       'download.smartscreenNote':
         'Windows SmartScreen: early builds are unsigned — click More info \u2192 Run anyway. Future updates install automatically inside Endurance.',
+      'ios.eyebrow': 'iOS 17+ \u00b7 No Jailbreak \u00b7 No JIT',
+      'ios.title': 'Install Endurance on iOS',
+      'ios.lead':
+        'Works on stock iPhone & iPad with zero jailbreak and zero JIT setup. Add Endurance\u2019s official source once to get automatic updates in SideStore, AltStore, or Feather.',
+      'ios.addSideStore': 'Add to SideStore',
+      'ios.addAltStore': 'Add to AltStore',
+      'ios.recommended': 'Recommended',
+      'ios.sourceLabel': 'Source URL (SideStore / AltStore / Feather / ESign)',
+      'ios.copy': 'Copy',
+      'ios.copied': 'Copied!',
+      'ios.step1':
+        'Install SideStore (needs a PC once for 5 minutes — no jailbreak) or use Feather / ESign with your own signing certificate.',
+      'ios.step2':
+        'Tap "Add to SideStore" above (or paste the Source URL) and install Endurance — updates will arrive automatically.',
+      'ios.step3':
+        'Launch normally from your Home Screen — Endurance runs native Metal with no JIT required.',
+      'ios.directIpa': 'Download .ipa directly (Sideloadly / LiveContainer / TrollStore)',
       'platforms.available': 'Available',
       'platforms.android': 'v2.2 Beta',
       'platforms.ios': 'v2.2 Experimental',
@@ -129,11 +147,29 @@
       'download.androidCta': 'Android (.apk)',
       'download.debCta': 'Ubuntu / Debian (.deb)',
       'download.tarCta': 'Портативный Linux (.tar.gz)',
-      'download.iosCta': 'iOS Experimental (.ipa)',
+      'download.iosCta': 'iOS Experimental (.ipa / SideStore)',
+      'download.iosBtnCta': 'iOS (.ipa / SideStore)',
       'download.checksums': 'Хэши SHA-256',
       'download.allReleases': 'Все релизы на GitHub',
       'download.smartscreenNote':
         'Windows SmartScreen: ранние сборки пока без цифровой подписи — нажмите «Подробнее» \u2192 «Выполнить в любом случае». Дальнейшие обновления устанавливаются внутри Endurance.',
+      'ios.eyebrow': 'iOS 17+ \u00b7 Без джейлбрейка \u00b7 Без JIT',
+      'ios.title': 'Установка Endurance на iOS',
+      'ios.lead':
+        'Работает на обычном iPhone и iPad без джейлбрейка и без настройки JIT. Добавьте официальный источник один раз — и обновления будут приходить прямо в SideStore, AltStore или Feather.',
+      'ios.addSideStore': 'Добавить в SideStore',
+      'ios.addAltStore': 'Добавить в AltStore',
+      'ios.recommended': 'Лучший выбор',
+      'ios.sourceLabel': 'URL источника (SideStore / AltStore / Feather / ESign)',
+      'ios.copy': 'Копировать',
+      'ios.copied': 'Скопировано!',
+      'ios.step1':
+        'Установите SideStore (ПК нужен один раз на 5 минут, джейлбрейк не требуется) или используйте Feather / ESign со своим сертификатом.',
+      'ios.step2':
+        'Нажмите «Добавить в SideStore» выше (или вставьте URL источника) и установите Endurance — новые версии будут приходить автоматически.',
+      'ios.step3':
+        'Запускайте Endurance как обычное приложение — движок Metal работает без JIT.',
+      'ios.directIpa': 'Скачать .ipa напрямую (Sideloadly / LiveContainer / TrollStore)',
       'platforms.available': 'Доступно',
       'platforms.android': 'v2.2 Beta',
       'platforms.ios': 'v2.2 эксперимент',
@@ -181,14 +217,18 @@
   ];
 
   var currentLang = 'en';
-  var releaseSizes = { win: null, linux: null, android: null };
+  var releaseSizes = { win: null, linux: null, android: null, ios: null };
   var currentLightboxIdx = 0;
   var isDesktopLinux = false;
   var isAndroid = false;
+  var isIos = false;
 
   try {
     var ua = (window.navigator && (window.navigator.userAgent || window.navigator.platform)) || '';
     isAndroid = /Android/i.test(ua);
+    isIos =
+      /iPhone|iPad|iPod/i.test(ua) ||
+      (window.navigator && window.navigator.platform === 'MacIntel' && window.navigator.maxTouchPoints > 1);
     isDesktopLinux = /Linux|X11/i.test(ua) && !isAndroid;
   } catch (e) {}
 
@@ -198,7 +238,21 @@
     var linuxBtn = document.getElementById('download-linux');
     var androidBtn = document.getElementById('download-android');
     if (!actions || !winBtn) return;
-    if (isAndroid && androidBtn) {
+    if (isIos) {
+      var iosBtn = document.createElement('button');
+      iosBtn.type = 'button';
+      iosBtn.id = 'download-ios-primary';
+      iosBtn.className = 'btn-primary';
+      iosBtn.setAttribute('data-open-ios-modal', '');
+      iosBtn.innerHTML =
+        '<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+        '<rect x="6" y="2.5" width="12" height="19" rx="2.5" /><line x1="10.5" y1="18.5" x2="13.5" y2="18.5" /></svg>' +
+        '<span data-i18n="download.iosBtnCta">iOS (.ipa / SideStore)</span>' +
+        '<span class="btn-beta-badge">METAL</span>';
+      winBtn.classList.remove('btn-primary');
+      winBtn.classList.add('btn-secondary');
+      actions.insertBefore(iosBtn, winBtn);
+    } else if (isAndroid && androidBtn) {
       androidBtn.classList.remove('btn-secondary');
       androidBtn.classList.add('btn-primary');
       winBtn.classList.remove('btn-primary');
@@ -235,13 +289,20 @@
   function updateReleaseMetaText() {
     var metaEl = document.getElementById('release-meta');
     if (!metaEl) return;
-    var activeSize = isAndroid
-      ? releaseSizes.android
-      : isDesktopLinux
-        ? releaseSizes.linux
-        : releaseSizes.win;
+    var activeSize = isIos
+      ? releaseSizes.ios
+      : isAndroid
+        ? releaseSizes.android
+        : isDesktopLinux
+          ? releaseSizes.linux
+          : releaseSizes.win;
     if (activeSize) {
-      if (isAndroid) {
+      if (isIos) {
+        metaEl.textContent =
+          currentLang === 'ru'
+            ? 'iOS 17+ Metal \u00b7 IPA (' + activeSize + ' МБ) \u00b7 SideStore \u00b7 AltStore \u00b7 Без джейлбрейка'
+            : 'iOS 17+ Metal \u00b7 IPA (' + activeSize + ' MB) \u00b7 SideStore \u00b7 AltStore \u00b7 No Jailbreak';
+      } else if (isAndroid) {
         metaEl.textContent =
           currentLang === 'ru'
             ? 'Android arm64 Beta \u00b7 APK (' + activeSize + ' МБ) \u00b7 Windows \u00b7 Linux'
@@ -254,11 +315,16 @@
       } else {
         metaEl.textContent =
           currentLang === 'ru'
-            ? 'Windows 10/11 x64 \u00b7 ZIP (' + activeSize + ' МБ) \u00b7 Linux \u00b7 Android Beta'
-            : 'Windows 10/11 x64 \u00b7 ZIP (' + activeSize + ' MB) \u00b7 Linux \u00b7 Android Beta';
+            ? 'Windows 10/11 x64 \u00b7 ZIP (' + activeSize + ' МБ) \u00b7 Linux \u00b7 Android Beta \u00b7 iOS'
+            : 'Windows 10/11 x64 \u00b7 ZIP (' + activeSize + ' MB) \u00b7 Linux \u00b7 Android Beta \u00b7 iOS';
       }
     } else {
       metaEl.textContent = t('download.metaDefault');
+    }
+    var directLabel = document.getElementById('ios-direct-ipa-label');
+    if (directLabel && releaseSizes.ios) {
+      var unit = currentLang === 'ru' ? ' МБ' : ' MB';
+      directLabel.textContent = t('ios.directIpa') + ' \u00b7 ' + releaseSizes.ios + unit;
     }
   }
 
@@ -916,10 +982,13 @@
   function initModals() {
     var detailsModal = document.getElementById('details-modal');
     var lightboxModal = document.getElementById('lightbox-modal');
+    var iosModal = document.getElementById('ios-modal');
     var openDetailsBtn = document.getElementById('open-details-btn');
     var footerDetailsBtn = document.getElementById('footer-details-btn');
     var prevBtn = document.getElementById('lightbox-prev');
     var nextBtn = document.getElementById('lightbox-next');
+    var copySourceBtn = document.getElementById('ios-copy-source');
+    var sourceUrlEl = document.getElementById('ios-source-url');
 
     if (openDetailsBtn) {
       openDetailsBtn.addEventListener('click', function () {
@@ -930,6 +999,46 @@
     if (footerDetailsBtn) {
       footerDetailsBtn.addEventListener('click', function () {
         openModal(detailsModal);
+      });
+    }
+
+    var iosTriggers = document.querySelectorAll('[data-open-ios-modal]');
+    for (var ioi = 0; ioi < iosTriggers.length; ioi++) {
+      iosTriggers[ioi].addEventListener('click', function (e) {
+        e.preventDefault();
+        openModal(iosModal);
+      });
+    }
+
+    if (copySourceBtn && sourceUrlEl) {
+      var copyResetTimer = null;
+      copySourceBtn.addEventListener('click', function () {
+        var urlText = sourceUrlEl.textContent ? sourceUrlEl.textContent.trim() : '';
+        if (!urlText) return;
+        var markCopied = function () {
+          copySourceBtn.textContent = t('ios.copied');
+          copySourceBtn.classList.add('is-copied');
+          if (copyResetTimer) window.clearTimeout(copyResetTimer);
+          copyResetTimer = window.setTimeout(function () {
+            copySourceBtn.textContent = t('ios.copy');
+            copySourceBtn.classList.remove('is-copied');
+          }, 1800);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(urlText).then(markCopied).catch(markCopied);
+        } else {
+          try {
+            var ta = document.createElement('textarea');
+            ta.value = urlText;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+          } catch (err) {}
+          markCopied();
+        }
       });
     }
 
@@ -954,7 +1063,7 @@
       });
     }
 
-    var modals = [detailsModal, lightboxModal];
+    var modals = [detailsModal, lightboxModal, iosModal];
     for (var m = 0; m < modals.length; m++) {
       (function (modal) {
         if (!modal) return;
@@ -976,6 +1085,7 @@
       if (e.key === 'Escape') {
         closeModal(detailsModal);
         closeModal(lightboxModal);
+        closeModal(iosModal);
       } else if (lightboxModal && !lightboxModal.hidden) {
         if (e.key === 'ArrowLeft') renderLightboxSlide(currentLightboxIdx - 1);
         else if (e.key === 'ArrowRight') renderLightboxSlide(currentLightboxIdx + 1);
@@ -1015,6 +1125,10 @@
         var debLink = document.getElementById('download-deb');
         var tarLink = document.getElementById('download-tar');
         var iosLink = document.getElementById('download-ios');
+        var iosDirectLink = document.getElementById('ios-modal-direct-ipa');
+        var sideStoreLink = document.getElementById('ios-add-sidestore');
+        var altStoreLink = document.getElementById('ios-add-altstore');
+        var sourceCodeEl = document.getElementById('ios-source-url');
         var sumsLink = document.getElementById('download-sums');
 
         if (verEl && meta.tag) {
@@ -1027,12 +1141,20 @@
           if (meta.assets.debUrl && debLink) debLink.href = meta.assets.debUrl;
           if (meta.assets.tarUrl && tarLink) tarLink.href = meta.assets.tarUrl;
           if (meta.assets.iosUrl && iosLink) iosLink.href = meta.assets.iosUrl;
+          if (meta.assets.iosUrl && iosDirectLink) iosDirectLink.href = meta.assets.iosUrl;
+          if (meta.assets.altstoreSourceUrl) {
+            var encSrc = encodeURIComponent(meta.assets.altstoreSourceUrl);
+            if (sideStoreLink) sideStoreLink.href = 'sidestore://source?url=' + encSrc;
+            if (altStoreLink) altStoreLink.href = 'altstore://source?url=' + encSrc;
+            if (sourceCodeEl) sourceCodeEl.textContent = meta.assets.altstoreSourceUrl;
+          }
           if (meta.assets.sumsUrl && sumsLink) sumsLink.href = meta.assets.sumsUrl;
         }
         if (meta.sizesMb && typeof meta.sizesMb === 'object') {
           if (meta.sizesMb.win) releaseSizes.win = String(meta.sizesMb.win);
           if (meta.sizesMb.linux) releaseSizes.linux = String(meta.sizesMb.linux);
           if (meta.sizesMb.android) releaseSizes.android = String(meta.sizesMb.android);
+          if (meta.sizesMb.ios) releaseSizes.ios = String(meta.sizesMb.ios);
           updateReleaseMetaText();
         }
       })
