@@ -38,21 +38,22 @@
       'shots.4.tag': 'Migration, Java & Themes',
       'shots.5.title': 'P2P Co-op & Mod Sync',
       'shots.5.tag': 'Encrypted QUIC \u00b7 Auto LAN',
-      'download.metaDefault': 'Windows 10/11, Linux (x64) & Android (Beta)',
+      'download.metaDefault': 'Windows 10/11, Linux (x64), Android (Beta) & iOS (Experimental)',
       'download.title': 'Download Endurance',
       'download.subtitle':
-        'Standalone builds distributed via GitHub Releases for Windows, Linux, and Android (Beta) — ready out of the box with no background bloat.',
+        'Standalone builds distributed via GitHub Releases for Windows, Linux, Android (Beta), and iOS (Experimental) — ready out of the box with no background bloat.',
       'download.winCta': 'Download for Windows',
       'download.linuxCta': 'Download for Linux (.AppImage)',
       'download.androidCta': 'Android (.apk)',
       'download.debCta': 'Ubuntu / Debian (.deb)',
       'download.tarCta': 'Linux Portable (.tar.gz)',
+      'download.iosCta': 'iOS Experimental (.ipa)',
       'download.checksums': 'SHA-256 Checksums',
       'download.allReleases': 'All Releases on GitHub',
       'download.smartscreenNote':
         'Windows SmartScreen: early builds are unsigned — click More info \u2192 Run anyway. Future updates install automatically inside Endurance.',
       'platforms.available': 'Available',
-      'platforms.android': 'v2.1 Beta',
+      'platforms.android': 'v2.2 Beta',
       'platforms.ios': 'v2.2 Experimental',
       'footer.disclaimer':
         'Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.',
@@ -79,11 +80,12 @@
       'details.r3Title': 'Endurance 2.0 & Android Beta (Live in v2.0)',
       'details.r3Desc':
         'Faster startup, redesigned Material 3 desktop & mobile UI, and the first public Android Beta APK with a native Rust/Vulkan engine, Bedrock-style touch HUD, full audio, Microsoft & Ely.by auth, and P2P cross-play.',
-      'details.r4Title': 'Co-op v2, Player Comfort & Pixel Android HUD (Live Now)',
+      'details.r4Title': 'Co-op v2, Player Comfort & Pixel Android HUD (Live in v2.1)',
       'details.r4Desc':
         'Multi-transport VPN-free P2P Co-op (Direct TCP+UPnP, QUIC, self-hostable WSS), in-place MC version switcher, world ZIP backups, servers.dat live ping, screenshots gallery, desktop shortcuts, Drag & Drop import, and a true pixel-art Android HUD with F3.',
-      'details.r5Title': 'iOS Metal (Experimental)',
-      'details.r5Desc': 'No-JIT Rust/Metal .ipa builds via sideloading for Apple devices.',
+      'details.r5Title': 'Background Downloads, Shaders Fix, Cross-Engine Co-op & iOS Metal (Live Now)',
+      'details.r5Desc':
+        'Pauseable Android background downloads, fixed mobile Vulkan shaders + Render Scale, in-app APK updater, Java \u2194 Rust Co-op, editable recommended mod presets, .hpack export, pre-launch world auto-backups, JVM/GC & graphics presets, freeze diagnostics, and experimental No-JIT iOS Metal (.ipa).',
     },
     ru: {
       pageTitle: 'Endurance — Минималистичный лаунчер Minecraft',
@@ -118,21 +120,22 @@
       'shots.4.tag': 'Миграция, Java и темы',
       'shots.5.title': 'P2P-кооп и синхронизация',
       'shots.5.tag': 'Шифрование QUIC \u00b7 Авто-LAN',
-      'download.metaDefault': 'Windows 10/11, Linux (x64) и Android (Beta)',
+      'download.metaDefault': 'Windows 10/11, Linux (x64), Android (Beta) и iOS (Experimental)',
       'download.title': 'Скачать Endurance',
       'download.subtitle':
-        'Готовые сборки через GitHub Releases для Windows, Linux и Android (Beta). Работают сразу из коробки — без тяжёлых установщиков и фонового мусора.',
+        'Готовые сборки через GitHub Releases для Windows, Linux, Android (Beta) и iOS (Experimental). Работают сразу из коробки — без тяжёлых установщиков и фонового мусора.',
       'download.winCta': 'Скачать для Windows',
       'download.linuxCta': 'Скачать для Linux (.AppImage)',
       'download.androidCta': 'Android (.apk)',
       'download.debCta': 'Ubuntu / Debian (.deb)',
       'download.tarCta': 'Портативный Linux (.tar.gz)',
+      'download.iosCta': 'iOS Experimental (.ipa)',
       'download.checksums': 'Хэши SHA-256',
       'download.allReleases': 'Все релизы на GitHub',
       'download.smartscreenNote':
         'Windows SmartScreen: ранние сборки пока без цифровой подписи — нажмите «Подробнее» \u2192 «Выполнить в любом случае». Дальнейшие обновления устанавливаются внутри Endurance.',
       'platforms.available': 'Доступно',
-      'platforms.android': 'v2.1 Beta',
+      'platforms.android': 'v2.2 Beta',
       'platforms.ios': 'v2.2 эксперимент',
       'footer.disclaimer':
         'Не является официальным продуктом Minecraft. Не одобрено и не связано с Mojang или Microsoft.',
@@ -159,11 +162,12 @@
       'details.r3Title': 'Endurance 2.0 и Android Beta (в v2.0)',
       'details.r3Desc':
         'Ускоренный запуск, обновлённый интерфейс Material 3 для ПК и смартфонов и первая публичная Android Beta с нативным Rust/Vulkan-движком, сенсорным управлением в стиле Bedrock, полным звуком, Microsoft/Ely.by и P2P-коопом.',
-      'details.r4Title': 'Co-op v2, комфорт игрока и пиксельный Android HUD (Уже вышло)',
+      'details.r4Title': 'Co-op v2, комфорт игрока и пиксельный Android HUD (в v2.1)',
       'details.r4Desc':
         'Многотранспортный P2P-кооп без VPN (Direct TCP+UPnP, QUIC, свой WSS-релей), смена версии MC на месте, ZIP-бэкапы миров, живой пинг servers.dat, галерея скриншотов, ярлыки, Drag & Drop импорт и настоящий пиксель-арт HUD на Android с F3.',
-      'details.r5Title': 'iOS Metal (экспериментально)',
-      'details.r5Desc': 'Сборки на Rust/Metal .ipa без JIT для установки через sideloading.',
+      'details.r5Title': 'Фоновая загрузка, шейдеры, кросс-движковый кооп и iOS Metal (Уже вышло)',
+      'details.r5Desc':
+        'Фоновая загрузка ресурсов на Android с паузой, исправление мобильных шейдеров Vulkan + Render Scale, встроенный APK-обновлятор, Co-op Java \u2194 Rust, настраиваемый пресет модов, экспорт .hpack, авто-бэкапы миров, профили JVM/GC, пресеты графики, диагностика фризов и экспериментальный iOS Metal (.ipa).',
     },
   };
 
@@ -1010,6 +1014,7 @@
         var androidBtn = document.getElementById('download-android');
         var debLink = document.getElementById('download-deb');
         var tarLink = document.getElementById('download-tar');
+        var iosLink = document.getElementById('download-ios');
         var sumsLink = document.getElementById('download-sums');
 
         if (verEl && meta.tag) {
@@ -1021,6 +1026,7 @@
           if (meta.assets.androidUrl && androidBtn) androidBtn.href = meta.assets.androidUrl;
           if (meta.assets.debUrl && debLink) debLink.href = meta.assets.debUrl;
           if (meta.assets.tarUrl && tarLink) tarLink.href = meta.assets.tarUrl;
+          if (meta.assets.iosUrl && iosLink) iosLink.href = meta.assets.iosUrl;
           if (meta.assets.sumsUrl && sumsLink) sumsLink.href = meta.assets.sumsUrl;
         }
         if (meta.sizesMb && typeof meta.sizesMb === 'object') {

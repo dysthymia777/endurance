@@ -33,8 +33,8 @@
       "@type": "SoftwareApplication",
       "name": "Endurance",
       "applicationCategory": "GameApplication",
-      "operatingSystem": "Windows 10, Windows 11, Linux, Android",
-      "softwareVersion": "2.1.0",
+      "operatingSystem": "Windows 10, Windows 11, Linux, Android, iOS",
+      "softwareVersion": "2.2.0",
       "description": "Minimalist cross-platform Minecraft launcher and modpack workspace built with Rust and Tauri v2.",
       "url": "https://dysthymia777.github.io/endurance/",
       "downloadUrl": "https://github.com/dysthymia777/endurance/releases/latest",
@@ -349,19 +349,19 @@
 
       <div class="download-panel">
         <div class="download-top-meta">
-          <span class="version-pill" id="release-version">v2.1.0</span>
+          <span class="version-pill" id="release-version">v2.2.0</span>
           <span class="meta-dot" aria-hidden="true"></span>
-          <span class="release-meta" id="release-meta" data-i18n="download.metaDefault">Windows 10/11, Linux (x64) &amp; Android (Beta)</span>
+          <span class="release-meta" id="release-meta" data-i18n="download.metaDefault">Windows 10/11, Linux (x64), Android (Beta) &amp; iOS (Experimental)</span>
         </div>
 
         <h2 class="download-title" data-i18n="download.title">Download Endurance</h2>
         <p class="download-subtitle" data-i18n="download.subtitle">
-          Standalone builds distributed via GitHub Releases for Windows, Linux, and Android (Beta) — ready out of the box with no background bloat.
+          Standalone builds distributed via GitHub Releases for Windows, Linux, Android (Beta), and iOS (Experimental) — ready out of the box with no background bloat.
         </p>
 
         <div class="download-actions" id="download-actions">
           <a
-            href="https://github.com/dysthymia777/endurance/releases/download/v2.1.0/Endurance-2.1.0-win64.zip"
+            href="https://github.com/dysthymia777/endurance/releases/download/v2.2.0/Endurance-2.2.0-win64.zip"
             target="_blank"
             rel="noopener noreferrer"
             class="btn-primary"
@@ -379,7 +379,7 @@
           </a>
 
           <a
-            href="https://github.com/dysthymia777/endurance/releases/download/v2.1.0/Endurance-2.1.0-linux-x86_64.AppImage"
+            href="https://github.com/dysthymia777/endurance/releases/download/v2.2.0/Endurance-2.2.0-linux-x86_64.AppImage"
             target="_blank"
             rel="noopener noreferrer"
             class="btn-secondary"
@@ -398,7 +398,7 @@
           </a>
 
           <a
-            href="https://github.com/dysthymia777/endurance/releases/download/v2.1.0/Endurance-2.1.0-beta.1-android-arm64.apk"
+            href="https://github.com/dysthymia777/endurance/releases/download/v2.2.0/Endurance-2.2.0-beta.1-android-arm64.apk"
             target="_blank"
             rel="noopener noreferrer"
             class="btn-secondary"
@@ -420,7 +420,7 @@
 
         <div class="download-sublinks">
           <a
-            href="https://github.com/dysthymia777/endurance/releases/download/v2.1.0/Endurance-2.1.0-linux-amd64.deb"
+            href="https://github.com/dysthymia777/endurance/releases/download/v2.2.0/Endurance-2.2.0-linux-amd64.deb"
             target="_blank"
             rel="noopener noreferrer"
             id="download-deb"
@@ -428,7 +428,7 @@
           >Ubuntu / Debian (.deb)</a>
           <span class="sublink-sep" aria-hidden="true">&middot;</span>
           <a
-            href="https://github.com/dysthymia777/endurance/releases/download/v2.1.0/Endurance-2.1.0-linux-x64.tar.gz"
+            href="https://github.com/dysthymia777/endurance/releases/download/v2.2.0/Endurance-2.2.0-linux-x64.tar.gz"
             target="_blank"
             rel="noopener noreferrer"
             id="download-tar"
@@ -436,7 +436,15 @@
           >Linux Portable (.tar.gz)</a>
           <span class="sublink-sep" aria-hidden="true">&middot;</span>
           <a
-            href="https://github.com/dysthymia777/endurance/releases/download/v2.1.0/SHA256SUMS.txt"
+            href="https://github.com/dysthymia777/endurance/releases/download/v2.2.0/Endurance-2.2.0-ios-experimental.ipa"
+            target="_blank"
+            rel="noopener noreferrer"
+            id="download-ios"
+            data-i18n="download.iosCta"
+          >iOS Experimental (.ipa)</a>
+          <span class="sublink-sep" aria-hidden="true">&middot;</span>
+          <a
+            href="https://github.com/dysthymia777/endurance/releases/download/v2.2.0/SHA256SUMS.txt"
             target="_blank"
             rel="noopener noreferrer"
             id="download-sums"
@@ -469,9 +477,9 @@
           <div class="platform-item is-available">
             <span class="platform-dot" aria-hidden="true"></span>
             <span class="platform-name">Android</span>
-            <span class="platform-state" data-i18n="platforms.android">v2.1 Beta</span>
+            <span class="platform-state" data-i18n="platforms.android">v2.2 Beta</span>
           </div>
-          <div class="platform-item">
+          <div class="platform-item is-available">
             <span class="platform-dot" aria-hidden="true"></span>
             <span class="platform-name">iOS</span>
             <span class="platform-state" data-i18n="platforms.ios">v2.2 Experimental</span>
@@ -563,15 +571,15 @@
             <div class="roadmap-item">
               <span class="roadmap-ver">v2.1</span>
               <div>
-                <strong data-i18n="details.r4Title">Co-op v2, Player Comfort &amp; Pixel Android HUD (Live Now)</strong>
+                <strong data-i18n="details.r4Title">Co-op v2, Player Comfort &amp; Pixel Android HUD (Live in v2.1)</strong>
                 <p data-i18n="details.r4Desc">Multi-transport VPN-free P2P Co-op (Direct TCP+UPnP, QUIC, self-hostable WSS), in-place MC version switcher, world ZIP backups, servers.dat live ping, screenshots gallery, desktop shortcuts, Drag &amp; Drop import, and a true pixel-art Android HUD with F3.</p>
               </div>
             </div>
             <div class="roadmap-item">
               <span class="roadmap-ver">v2.2</span>
               <div>
-                <strong data-i18n="details.r5Title">iOS Metal (Experimental)</strong>
-                <p data-i18n="details.r5Desc">No-JIT Rust/Metal .ipa builds via sideloading for Apple devices.</p>
+                <strong data-i18n="details.r5Title">Background Downloads, Shaders Fix, Cross-Engine Co-op &amp; iOS Metal (Live Now)</strong>
+                <p data-i18n="details.r5Desc">Pauseable Android background downloads, fixed mobile Vulkan shaders + Render Scale, in-app APK updater, Java &harr; Rust Co-op, editable recommended mod presets, .hpack export, pre-launch world auto-backups, JVM/GC &amp; graphics presets, freeze diagnostics, and experimental No-JIT iOS Metal (.ipa).</p>
               </div>
             </div>
           </div>
